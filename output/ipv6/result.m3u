@@ -1,117 +1,118 @@
 #EXTM3U x-tvg-url="https://g.blfrp.cn/https://raw.githubusercontent.com/jsf4054/iptv/refs/heads/master/output/epg/epg.gz"
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🕘️更新时间",2026-11-25 12:50:20
-https://mytv.cdn.loc.cc/o12.php?id=fct
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🕘️更新时间",2026-12-03 20:18:31
+https://cdn3.indevs.in/stream/tvb/fct/#https://cdn3.indevs.in/stream/tvb/fct4k/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
-https://mytv.cdn.loc.cc/o12.php?id=fct
+https://cdn3.indevs.in/stream/tvb/fct/#https://cdn3.indevs.in/stream/tvb/fct4k/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
-http://cc.123.rr.kg/163189/fct
+https://cdn3.indevs.in/stream/tvb/fct/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
-https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台.png" group-title="港澳台",翡翠台
-http://cdn9.163189.xyz/smt1.1.php?id=jade_twn
+https://hrtv.118138.xyz/hr/VFZC57-h57-gKOmprOadpSk.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
+https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="./pic/logos翡翠台.png" group-title="港澳台",翡翠台
-https://cdn6.cc.cd/163189/fct
+https://cc.123.rr.kg/163189/fct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
-https://smart.dxjc.pp.ua/smart.php?id=jade_twn&token=tmxk
+http://cdn5.163189.xyz/163189/fct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="港澳台",翡翠台
-https://smart.dxjc.pp.ua/smart.php?id=Jade_xue&token=tmxk
+http://cdn5.163189.xyz/163189/fct2
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
-http://cc.123.rr.kg/163189/wxxwt
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻
-http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
+https://cc.123.rr.kg/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
-https://cdn6.163189.xyz/163189/wxxw
+http://cc.123.rr.kg/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
+http://cdn6.123.rr.kg/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
+http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",无线新闻
-https://cdn6.cc.cd/163189/wxxwt
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",无线新闻
-https://cdn6.cc.cd/163189/wxxw
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",无线新闻
-http://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="./pic/logos无线新闻.png" group-title="港澳台",无线新闻
-https://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
-#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTHK32.png" group-title="港澳台",RTHK32
-https://fast.hidns.vip/163189/rthk32
-#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK32.png" group-title="港澳台",RTHK32
-https://cdn5.163189.xyz/live/rthk32/stream.m3u8
+https://cc.123.rr.kg/163189/wxxwt
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",无线新闻
+https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="./pic/logosRTHK 32.png" group-title="港澳台",RTHK32
-http://cdn.163189.xyz/163189/rthk32
-#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="./pic/logosRTHK 32.png" group-title="港澳台",RTHK32
-https://cdn.qd.je/163189/rthk32
+https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
 #EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTHK32.png" group-title="港澳台",RTHK32
-https://smart.dxjc.pp.ua/smart.php?id=rhk32_twn&token=tmxk
+https://cdn.qd.je/163189.php?id=rthk32
 #EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTHK32.png" group-title="港澳台",RTHK32
-https://cdn.123.rr.kg/163189/rthk32
+http://cdn5.163189.xyz/163189/rthk32
+#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTHK32.png" group-title="港澳台",RTHK32
+https://tv123.cc.cd/live.php?ch=385&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=220d31aead3e5301594655c61c0c9ff629dd365edaca03016eb04650fc3c1190
 #EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://iptv.yang-1989.xyz/logo/RTHK32.webp" group-title="港澳台",RTHK32
-#EXTVLCOPT:http-user-agent=okHttp/Mod-1.5.0.0
-https://cdn.qd.je/163189/rthk32
+https://tv123.cc.cd/live.php?ch=457&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=9c21b742587193f43a1b83fb3427ee8b3d733ea9a0f738c0061953a3e6f397d5
+#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://epg.v1.mk/logo/rthk32.png" group-title="港澳台",RTHK32
+https://tv123.cc.cd/live.php?ch=1390&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=100d1b7539f8102720f36a0fb26821c643f27422cdf60a54c5ae278b4af57934
+#EXTINF:-1 tvg-id="港台电视 32" tvg-name="RTHK32" tvg-logo="https://iptv.yang-1989.xyz/logo/RTHK32.webp" group-title="港澳台",RTHK32
+https://tv123.cc.cd/live.php?ch=3073&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=e682b3005f36e96c97c7cbde1ad8402bf1753133a1ab057be29a36bf1f853ec8
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Now新闻台.png" group-title="港澳台",Now新闻台
-http://cdn.163189.xyz/163189/now
-#EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Now新闻台.png" group-title="港澳台",Now新闻台
-https://fast.hidns.vip/163189/now
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="./pic/logosnow新闻.png" group-title="港澳台",Now新闻台
-https://cdn.qd.je/163189/now
-#EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="./pic/logosnow新闻.png" group-title="港澳台",Now新闻台
-http://cdn.123.rr.kg/163189/now
+https://iptv.yang-1989.xyz/hk/tnhkv6.m3u8
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Now新闻台.png" group-title="港澳台",Now新闻台
-https://cdn.123.rr.kg/163189/now
+https://cdn.qd.je/163189.php?id=now
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Now新闻台.png" group-title="港澳台",Now新闻台
-https://cdn.163189.xyz/163189/now
+http://cdn5.163189.xyz/163189/now
+#EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Now新闻台.png" group-title="港澳台",Now新闻台
+https://tv123.cc.cd/live.php?ch=383&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=bb8204738962d828d00af946a5cbd3eb8915b938ab696cf1caac804b0b10529c
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://iptv.yang-1989.xyz/logo/Now新聞台.webp" group-title="港澳台",Now新闻台
-#EXTVLCOPT:http-user-agent=okHttp/Mod-1.5.0.0
-https://cdn.qd.je/163189/now
+https://tv123.cc.cd/live.php?ch=446&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=7bade06408fb445f2d635e1e7bc421aefd196c1fe7a800e945050346657e0540
+#EXTINF:-1 tvg-id="NOW新闻台" tvg-name="Now新闻台" tvg-logo="https://epg.v1.mk/logo/now新闻台.png" group-title="港澳台",Now新闻台
+https://tv123.cc.cd/live.php?ch=1287&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=b3b973e67cb4e53f8de04d6733198db4f8338eaf6155306af0702b6b774fe3c2
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
-http://cc.123.rr.kg/163189/wxxwt
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",TVB News
-http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台",TVB News
-https://cdn6.163189.xyz/163189/wxxw
+https://cc.123.rr.kg/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
+http://cc.123.rr.kg/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
+http://cdn6.123.rr.kg/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
+http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",TVB News
-https://cdn6.cc.cd/163189/wxxwt
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",TVB News
-https://cdn6.cc.cd/163189/wxxw
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="./pic/logos无线新闻台.png" group-title="港澳台",TVB News
-http://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="./pic/logos无线新闻.png" group-title="港澳台",TVB News
-https://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
+https://cc.123.rr.kg/163189/wxxwt
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="TVB News" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB News.png" group-title="港澳台",TVB News
+https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-http://cc.123.rr.kg/163189/fhzw#http://173.208.234.146/live/fhzw.m3u8
+http://cc.123.rr.kg/163189/fhzw
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰中文.png" group-title="港澳台",凤凰卫视
+#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-https://cdn6.cc.cd/163189/fhzw
+http://www.52top.com.cn:678/play/sanzhiniao.php?id=1608285342287698006
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-http://cdn.163189.xyz/live/fhzw/stream.m3u8
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-https://cdn.iptv8k.top/dl/jrys.php?id=19&time=20240926215313&ip=111.229.253.40
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-https://cdn.163189.xyz/live/fhzw/stream.m3u8
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-http://cdn5.1678520.xyz:80/live/live2.1.php?id=fhzw
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="港澳台",凤凰卫视
-http://cdn5.1678520.xyz/live/live2.1.php?id=fhzw
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="./pic/logos凤凰中文.png" group-title="港澳台",凤凰卫视
+https://cc.123.rr.kg/163189/fhzw
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="./pic/logos凤凰卫视.png" group-title="港澳台",凤凰卫视
+https://tv123.cc.cd/live.php?ch=1398&sid=ddaf6c72b12b4e08840fc53320cc5ffa&exp=1796187037&sig=5745aa4abac7bfb7a643b19049bd264536dcdfadad9ced3f2aed6ce9588bf142
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰卫视" tvg-logo="./pic/logos凤凰卫视.png" group-title="港澳台",凤凰卫视
+https://tv123.cc.cd/live.php?ch=1000&sid=ddaf6c72b12b4e08840fc53320cc5ffa&exp=1796187037&sig=af3de3115536faee4162bc8d99563c06538d77b6e8730f580cf48a9c358da2b6
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰香港.png" group-title="港澳台",凤凰香港
+#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-http://[2409:8087:2001:20:2800:0:df6e:eb1d]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8#http://php.17186.eu.org/phtv/fhhk.m3u8
+http://www.52top.com.cn:678/play/sanzhiniao.php?id=1608285422787728006
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-https://cdn6.163189.xyz/163189/fhhk
+http://cc.123.rr.kg/163189/fhhk
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="./pic/logos凤凰香港.png" group-title="港澳台",凤凰香港
-https://cdn6.cc.cd/163189/fhhk
+https://cc.123.rr.kg/163189/fhhk
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="./pic/logos凤凰香港.png" group-title="港澳台",凤凰香港
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-https://smart.dxjc.pp.ua/smart.php?id=hkphoenix_twn&token=tmxk
+http://cdn5.163189.xyz/163189/fhhk
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-http://ott.mobaibox.com/PLTV/3/224/3221228530/index.m3u8
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-http://php.17186.eu.org/phtv/fhhk.m3u8
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="港澳台",凤凰香港
-https://cdn.qd.je/163189/fhhk
+https://tv123.cc.cd/live.php?ch=394&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=6f3d8716a95fd0585a1d7fbc52c5fd6cd4f75a731b3d3fb3202acad155040f21
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-http://cc.123.rr.kg/163189/fhzx#http://173.208.234.146/live/fhzx.m3u8
+http://cc.123.rr.kg/163189/fhzx
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰资讯.png" group-title="港澳台",凤凰资讯
+#EXTVLCOPT:http-user-agent=FengWatch/5.4.14
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-https://cdn6.163189.xyz/163189/fhzx
+http://www.52top.com.cn:678/play/sanzhiniao.php?id=1685677773164578006
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-https://hls-gateway.vpstv.net/streams/476958.m3u8
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="./pic/logos凤凰资讯.png" group-title="港澳台",凤凰资讯
+https://cc.123.rr.kg/163189/fhzx
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-https://cdn6.cc.cd/163189/fhzx
+http://cdn5.163189.xyz/163189/fhzx
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-http://cdn5.1678520.xyz:80/live/live2.1.php?id=fhzx
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-http://cdn5.1678520.xyz/live/live2.1.php?id=fhzx
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="港澳台",凤凰资讯
-http://cdn5.1678520.xyz/live/?id=fhzx
+https://iptv.yang-1989.xyz/hk/aedjry.m3u8

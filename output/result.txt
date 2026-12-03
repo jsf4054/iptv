@@ -1,60 +1,60 @@
 🕘️更新时间,#genre#
-2026-11-25 12:50:20,http://45.192.97.170:8880/play/701.m3u8
+2026-12-03 20:18:31,http://45.192.97.170:8880/play/37300.m3u8
 
 港澳台,#genre#
-翡翠台,http://45.192.97.170:8880/play/701.m3u8
-翡翠台,http://206.187.210.30/nnyy/nnyy.php?t=中国【香港区】&id=TVB-翡翠&l=1&key=888
+翡翠台,http://45.192.97.170:8880/play/37300.m3u8
+翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+翡翠台,http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
+翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
 翡翠台,http://110.235.82.60:8001/bysid/1
-翡翠台,https://mytv.cdn.loc.cc/o12.php?id=fct
-翡翠台,http://cc.123.rr.kg/163189/fct
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://cdn9.163189.xyz/smt1.1.php?id=jade_twn
+翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
 无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
+无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
+无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58596.ts
+无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.ts
+无线新闻,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=c
-无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=c
-无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-无线新闻,http://cc.123.rr.kg/163189/wxxwt
-无线新闻,http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
-RTHK32,https://fast.hidns.vip/163189/rthk32
-RTHK32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-RTHK32,http://cdn.163189.xyz/163189/rthk32
-RTHK32,https://cdn.qd.je/163189/rthk32
-RTHK32,https://smart.dxjc.pp.ua/smart.php?id=rhk32_twn&token=tmxk
-RTHK32,https://cdn.123.rr.kg/163189/rthk32
-RTHK32,https://cdn.qd.je/163189/rthk32
+RTHK32,http://caonima.898757.xyz/l/uAA9yTnp7htLZBe7VcrWD9P5LreDSJmfLD0_ZmTlhK2TZI1FlNgQmmPWfAVdBZ2Y/index.m3u8
+RTHK32,https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
+RTHK32,https://cdn.qd.je/163189.php?id=rthk32
+RTHK32,http://cdn5.163189.xyz/163189/rthk32
+RTHK32,https://tv123.cc.cd/live.php?ch=385&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=220d31aead3e5301594655c61c0c9ff629dd365edaca03016eb04650fc3c1190
+RTHK32,https://tv123.cc.cd/live.php?ch=457&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=9c21b742587193f43a1b83fb3427ee8b3d733ea9a0f738c0061953a3e6f397d5
+RTHK32,https://tv123.cc.cd/live.php?ch=1390&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=100d1b7539f8102720f36a0fb26821c643f27422cdf60a54c5ae278b4af57934
 Now新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-Now新闻台,http://206.187.210.30/nnyy/nnyy.php?t=中国【香港区】&id=Now-新闻&l=1&key=888
-Now新闻台,http://cdn.163189.xyz/163189/now
-Now新闻台,https://fast.hidns.vip/163189/now
-Now新闻台,https://cdn.qd.je/163189/now
-Now新闻台,http://cdn.123.rr.kg/163189/now
-Now新闻台,https://cdn.123.rr.kg/163189/now
-TVB News,http://cc.123.rr.kg/163189/wxxwt
-TVB News,http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
-TVB News,https://cdn6.163189.xyz/163189/wxxw
-TVB News,https://cdn6.cc.cd/163189/wxxwt
-TVB News,https://cdn6.cc.cd/163189/wxxw
-TVB News,http://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
-TVB News,https://smt.1678520.xyz/smt3.2.3.php?id=inews_twn
-凤凰卫视,http://tv.305362.xyz/zhth/tv.php?f=f40ccd&id=ea2c45
-凤凰卫视,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
-凤凰卫视,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰卫视,http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.35:5140
-凤凰卫视,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰卫视,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+Now新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+Now新闻台,https://iptv.yang-1989.xyz/hk/tnhkv6.m3u8
+Now新闻台,https://cdn.qd.je/163189.php?id=now
+Now新闻台,http://cdn5.163189.xyz/163189/now
+Now新闻台,https://tv123.cc.cd/live.php?ch=383&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=bb8204738962d828d00af946a5cbd3eb8915b938ab696cf1caac804b0b10529c
+Now新闻台,https://tv123.cc.cd/live.php?ch=446&sid=5607f4569d81ee46f5092f24173a8c8e&exp=1796343265&sig=7bade06408fb445f2d635e1e7bc421aefd196c1fe7a800e945050346657e0540
+TVB News,https://cc.123.rr.kg/163189/wxxw
+TVB News,http://cc.123.rr.kg/163189/wxxw
+TVB News,http://cdn6.123.rr.kg/163189/wxxw
+TVB News,http://cdn6.123.rr.kg/163189/wxxwt
+TVB News,https://cc.123.rr.kg/163189/wxxwt
+TVB News,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+TVB News,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+凤凰卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+凤凰卫视,http://tv.cloudcdn.me:80/live.ts?channelId=133041&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+凤凰卫视,http://caonima.898757.xyz/l/CCS2Dywd11Nfz558QSIxYOgVMBQcSDy3dki6hOct9j1Vc-aWspWNepSYXHpUgHiM/index.m3u8
+凤凰卫视,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+凤凰卫视,http://bobohome.ignorelist.com:20247/fengshows?id=2
 凤凰卫视,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
+凤凰卫视,http://cc.123.rr.kg/163189/fhzw
+凤凰香港,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
+凤凰香港,http://caonima.898757.xyz/l/Fzj-Mxli_e0MgKO8RPvNNoX-ZdeEiLI-6Gszewd5fniRKoLKNvyT7YIbbGm2-Iwb/index.m3u8
+凤凰香港,http://caonima.898757.xyz/l/6Mz4CJH_-HYmSJysqpNwA0M1fNJzQckCMoKDinHyvxMBHB_NgoTsfpd1ePBCvsBv/index.m3u8
+凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
+凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
-凤凰香港,http://[2409:8087:2001:20:2800:0:df6e:eb1d]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8#http://php.17186.eu.org/phtv/fhhk.m3u8
-凤凰香港,https://cdn6.163189.xyz/163189/fhhk
-凤凰香港,https://cdn6.cc.cd/163189/fhhk
-凤凰香港,https://smart.dxjc.pp.ua/smart.php?id=hkphoenix_twn&token=tmxk
-凤凰香港,http://ott.mobaibox.com/PLTV/3/224/3221228530/index.m3u8
-凤凰香港,http://php.17186.eu.org/phtv/fhhk.m3u8
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 凤凰资讯,https://live.264788.xyz/channel/fenghuangweishizixun?streamid=7fb13f400476e75ce6c34d1f40c28473&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-凤凰资讯,http://tv.305362.xyz/zhth/tv.php?f=f40ccd&id=e576da
 凤凰资讯,https://live.264788.xyz/channel/fenghuangweishizixun?streamid=7fb13f400476e75ce6c34d1f40c28473&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://cdn6.163189.xyz/163189/fhzx
 凤凰资讯,https://live.264788.xyz/channel/fenghuangweishizixun?streamid=77bd953dbf073e11b80bba0a8aca92c5&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 凤凰资讯,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
-凤凰资讯,http://206.187.210.30/nnyy/nnyy.php?t=中国【香港区】&id=凤凰资讯&l=1&key=888
 凤凰资讯,https://m.italkbbtv.com/live/62cc97174725b5305843c454
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv

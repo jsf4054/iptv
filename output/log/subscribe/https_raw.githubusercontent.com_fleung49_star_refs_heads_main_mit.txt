@@ -382,24 +382,73 @@ TRT WORLD,http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00
 TVG Network,http://tv.cloudcdn.me:80/live.ts?channelId=126192&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Weather Nation,http://tv.cloudcdn.me:80/live.ts?channelId=127363&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 
+🌈host LOS ANGELES,#genre# 
+KABC,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54049
+KCAL,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54083
+KCAL,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/288629
+KCBS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54084
+CBS NEWS LOS ANGELES,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54165
+KTLA,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54177
+KTTV,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54235
+KNBC,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54389
+
+🌈host NEWS CHANNEL,#genre#
+ABC NEWS LIVE,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/168545
+ACCUWEATHER,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/286621
+AFRICA NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161272
+AL JAZEERA ENG,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53834
+BBC WORLD NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/184402
+BLOOMBERG,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161280
+CBC NEWS CANADA,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/168540
+CGTN NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161286
+CNA,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/162525
+CNBC,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56586
+CNBC FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53418
+CNBC WORLD FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53417
+CNN,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56588
+CNN FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53416
+CP24,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53614
+DEUTSCHE WELLE,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161292
+EURONEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/168552
+FOX BUSINESS NETWORK FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53392
+FOX NEWS CHANNEL FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53391
+FOX WEATHER,http://206.212.246.239/live/john/franklin/286613.ts
+FRANCE 24,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56594
+MSNBC FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53370
+RTE NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53950
+RUSSIA TODAY,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161350
+SKY NEWS,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53974
+THE WEATHER CHANNEL FHD 1080,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53310
+TVG,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54971
+TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
+
 港澳台|备①,#genre#
 無綫新聞台,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-无线新闻,http://app.kds666.top:5566/api.php?id=5&s=2
-无线新闻,http://app.kds666.top:5566/api.php?id=7&s=1
 无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
+无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.m3u8
 无线新闻,http://ysift55.xyz/9F54C43547F0/28EB3B5ABFD4/616461
 无线新闻,http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
 无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
-翡翠台,http://app.kds666.top:5566/api.php?id=5&s=1
+翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+明珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
+翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,https://cdn6.cc.cd/163189/fct
 華麗翡翠台1,https://cdn6.cc.cd/163189/hlfct
 華麗翡翠台2,https://cdn3.123.rr.kg/stream/live/hlt/
 華麗翡翠台(硬字幕),https://cdn6.cc.cd/163189/jade
 華麗翡翠台(新加坡),https://cdn3.123.rr.kg/stream/live/jade/
 明珠台,https://cdn6.cc.cd/163189/mzt
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+TVB Plus,http://50.7.233.114:8278/j2_twn/playlist.m3u8
 TVB Plus,http://167.88.62.43:64012/0.ts
 TVB Plus,https://cdn6.cc.cd/163189/tvbp
 TVB Plus,https://cdn3.123.rr.kg/stream/tvb/tvbp/
+TVB娱乐新闻,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
 TVB娱乐新闻台,https://cdn6.cc.cd/163189/ylxw
 TVBe,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbe-tvbanywhereus/playlist.m3u8
 TVBe,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495602
@@ -415,39 +464,43 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 功夫台,https://cdn6.cc.cd/163189/yzwx
 千禧经典台,https://cdn3.123.rr.kg/163189/tvbc
 千禧经典台,http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133057
-凤凰中文,http://app.kds666.top:5566/api.php?id=1&s=2
+凤凰中文,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+凤凰中文,http://ccav.zone.id/php/fh.php?id=2
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰中文,http://156.238.224.170:7001/fhx.php?id=cn
 凤凰中文,http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzw
 凤凰中文,https://cdn6.cc.cd/163189/fhzw
+凤凰中文,https://iptv.raind.fun/fengshows-chinese.flv?live=1
 凤凰中文,video://https://www.faintv.com/channel/204
 凤凰中文,video://http://115.190.252.60/gangaotai/play.php?name=凤凰中文
 凤凰中文,http://31.43.191.125:8080/restream/restream/34629
-凤凰资讯,http://app.kds666.top:5566/api.php?id=2&s=2
+凤凰资讯,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
+凤凰资讯,http://ccav.zone.id/php/fh.php?id=1
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰资讯,http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzx
 凤凰资讯,https://cdn6.cc.cd/163189/fhzx
+凤凰资讯,https://iptv.raind.fun/fengshows-info.flv?live=1
 凤凰资讯,video://https://www.faintv.com/channel/120
 凤凰资讯,video://http://115.190.252.60/gangaotai/play.php?name=凤凰资讯
-凤凰香港,http://app.kds666.top:5566/api.php?id=129&s=11
-凤凰香港,http://app.kds666.top:5566/api.php?id=3&s=2
+凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
+凤凰香港,http://ccav.zone.id/php/fh.php?id=3
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 凤凰香港,https://cdn6.cc.cd/163189/fhhk
+凤凰香港,https://iptv.raind.fun/fengshows-hongkong.flv?live=1
 凤凰香港,video://https://www.faintv.com/channel/18965
 凤凰香港,video://http://115.190.252.60/gangaotai/play.php?name=凤凰香港
 凤凰美洲台,video://http://115.190.252.60/gangaotai/play.php?name=凤凰美洲
 凤凰美洲台,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=156408
-HOY76,http://app.kds666.top:5566/api.php?id=13&s=2
 HOY76,https://cdn11.123.rr.kg/163189/hoy76
-HOY77,http://app.kds666.top:5566/api.php?id=14&s=5
+HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 HOY77,https://cdn6.cc.cd/163189/hoy
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY77,https://cdn.123.rr.kg/163189/hoy
-HOY78,http://app.kds666.top:5566/api.php?id=14&s=2
+HOY78,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
 HOY78,https://cdn.123.rr.kg/163189/hoy78
 HOY78,https://fast.hidns.vip/163189/hoy78
 HOY剧集台,https://cdn11.163189.xyz/163189/c4df21397505587b
@@ -458,25 +511,19 @@ RTHK31,https://cdn.123.rr.kg/163189/rthk31
 RTHK31,https://fast.hidns.vip/163189/rthk31
 RTHK32,https://fast.hidns.vip/163189/rthk32
 RTHK32,https://cdn.123.rr.kg/163189/rthk32
-NOW新闻台,http://app.kds666.top:5566/api.php?id=16&s=2
 NOW新闻台,https://fast.hidns.vip/163189/now
 NOW新闻台,https://cdn.123.rr.kg/163189/now
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-NOW财经台,http://app.kds666.top:5566/api.php?id=17&s=2
-Now-爆谷台,http://app.kds666.top:5566/api.php?id=18&s=2
-Now-爆谷台,http://app.kds666.top:5566/api.php?id=133&s=11
 Now-爆谷台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-baogu
-Now-星影台,http://app.kds666.top:5566/api.php?id=19&s=2
-Now-星影台,http://app.kds666.top:5566/api.php?id=136&s=11
 Now-星影台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
-Now-华剧台,http://app.kds666.top:5566/api.php?id=22&s=2
-Now-华剧台,http://app.kds666.top:5566/api.php?id=132&s=11
 Now-华剧台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
 Now-紫金台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
-美亚电影,http://app.kds666.top:5566/api.php?id=13&s=1
+美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 POPC,http://app.kds666.top:5566/api.php?id=16&s=1
-ViuTV,http://app.kds666.top:5566/api.php?id=11&s=2
-ViuTV6,http://app.kds666.top:5566/api.php?id=12&s=2
+ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+VIUTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+VIUTV 6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
 VIU华剧台,http://app.kds666.top:5566/api.php?id=131&s=11
 巴士的AITV,http://app.kds666.top:5566/api.php?id=53&s=2
 香港C+頻道,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
@@ -489,22 +536,31 @@ VIU华剧台,http://app.kds666.top:5566/api.php?id=131&s=11
 澳門體育,https://cdn6.cc.cd/163189/amty
 澳門綜藝,https://cdn6.cc.cd/163189/amzy
 澳門蓮花,https://cdn6.cc.cd/163189/amlh
+天映频道,http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
 天映频道,https://10.fast.hidns.vip/163189/typd/
 天映频道,https://cdn10.123.rr.kg/163189/typd/
 天映频道,https://cdn3.indevs.in/stream/live/typd/
+天映经典,http://50.7.233.114:8278/Celestial2/playlist.m3u8
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
 天映经典,https://10.fast.hidns.vip/163189/ccm/
+Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
+Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
 Astro QJ,https://cdn3.indevs.in/stream/live/qj/
-Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
-爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
+Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
+Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+八度空间,http://50.7.233.114:8278/TV8/playlist.m3u8
 八度空间,https://cdn6.cc.cd/163189/8tv
 CH5,https://cdn6.cc.cd/163189/ch5
 CH8,https://cdn6.cc.cd/163189/ch8
 CHU,https://cdn6.cc.cd/163189/chu
-HUB娱家,http://rihou.cc:555/tv/[Hk]HUB娱家
-HUB都会,http://rihou.cc:555/tv/[Hk]HUB都会
+新加CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+新加CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+新加CHANNEL 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
 CCTV1,http://173.208.234.146/live/cctv1.m3u8
 CCTV1,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV2,http://173.208.234.146/live/cctv2.m3u8
@@ -512,11 +568,11 @@ CCTV2,http://74.91.26.218:82/live/cctv2hd.m3u8
 CCTV3,http://173.208.234.146/live/cctv3.m3u8
 CCTV3,http://74.91.26.218:82/live/cctv3hd.m3u8
 CCTV4,http://173.208.234.146/live/cctv4.m3u8
-CCTV4,http://bztv.tvbus.cc:8081/cdnlive/cctv4.m3u8
+CCTV4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV5,http://173.208.234.146/live/cctv5.m3u8
-CCTV5,http://45.192.97.170:8880/play/393.m3u8
+CCTV5,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/咪咕直连/cctv5.php?id=301
 CCTV5+,http://173.208.234.146/live/cctv5p.m3u8
-CCTV5+,http://45.192.97.170:8880/play/197.m3u8
+CCTV5+,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/咪咕直连/cctv5p.php?id=301
 CCTV6,http://173.208.234.146/live/cctv6.m3u8
 CCTV6,http://74.91.26.218:82/live/cctv6hd.m3u8
 CCTV7,http://173.208.234.146/live/cctv7.m3u8
@@ -524,7 +580,7 @@ CCTV7,http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV8,http://173.208.234.146/live/cctv8.m3u8
 CCTV8,http://74.91.26.218:82/live/cctv8hd.m3u8
 CCTV9,http://173.208.234.146/live/cctv9.m3u8
-CCTV9,https://cdn16.123.rr.kg/163189/cctv9
+CCTV9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV10,http://173.208.234.146/live/cctv10.m3u8
 CCTV10,http://74.91.26.218:82/live/cctv10hd.m3u8
 CCTV11,http://173.208.234.146/live/cctv11.m3u8
@@ -533,13 +589,12 @@ CCTV12,http://173.208.234.146/live/cctv12.m3u8
 CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV13,http://173.208.234.146/live/cctv13.m3u8
 CCTV13,http://74.91.26.218:82/live/cctv13hd.m3u8
-CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV14,http://173.208.234.146/live/cctv14.m3u8
-CCTV14,https://cdn16.123.rr.kg/163189/cctv14
+CCTV14,http://74.91.26.218:82/live/cctv14hd.m3u8
 CCTV15,http://173.208.234.146/live/cctv15.m3u8
-CCTV15,http://bztv.tvbus.cc:8081/cdnlive/cctv15.m3u8
+CCTV15,hhttp://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV16,http://173.208.234.146/live/cctv16.m3u8
-CCTV16,http://bztv.tvbus.cc:8081/cdnlive/cctv16.m3u8
+CCTV16,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/cctv16.php?id=301
 CCTV17,http://173.208.234.146/live/cctv17.m3u8
 CCTV17,http://74.91.26.218:82/live/cctv17hd.m3u8
 cctv4k,http://107.150.52.50:82/live/cctv4k.m3u8
@@ -562,25 +617,36 @@ KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
 華語電視三台,http://38.64.72.148/hls/modn/list/4003/playlist.m3u8
 南美新聞台,video://https://m.italkbbtv.com/live/62cc94444725b5305843ae06
 寰宇新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
-寰宇新闻台,http://app.kds666.top:5566/api.php?id=6&s=3
-镜新闻,http://app.kds666.top:5566/api.php?id=4&s=3
-中天新闻,http://app.kds666.top:5566/api.php?id=1&s=3
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+中天新闻,http://50.7.233.114:8278/ctinews/playlist.m3u8
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-中天新闻,https://tvv.tw/raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-中天新闻,http://app.kds666.top:5566/api.php?id=1&s=3
+中天新闻,http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天新闻&l=2&any=1&key=888
+中天新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 中天新闻 YT,https://www.youtube.com/watch?v=vr3XyVCR4T0
-中天综合,http://app.kds666.top:5566/api.php?id=127&s=11
-中天娱乐,http://app.kds666.top:5566/api.php?id=128&s=11
-中天亞洲台,http://app.kds666.top:5566/api.php?id=14&s=4
+中天娱乐,http://50.7.233.114:8278/ctient/playlist.m3u8
+中天综合,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
 中天亚洲,http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
 中視新聞,http://74.91.26.218:82/live/ctvnews.m3u8
 中視,http://74.91.26.218:82/live/ctv.m3u8
 中视经典,http://167.88.62.43:64008/0.ts
 中视菁采,http://167.88.62.43:64009/0.ts
+TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
+TVBS新闻,http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+TVBS欢乐,http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+TVBS Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 TVBS亞洲台,http://15611-huge.cdn-o2.me/live/4b1cb29e33/9ea2b8c5e827/500947.ts
 TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
+东森新闻,http://50.7.233.114:8278/ettvnews/playlist.m3u8
+东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+东森综合,http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
+东森戏剧,http://50.7.233.114:8278/ettvdrama/playlist.m3u8
+东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
+东森电影,http://50.7.233.114:8278/ettvmovie/playlist.m3u8
+东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+东森超视 34.5,http://50.7.233.114:8278/ettvsuper/playlist.m3u8
 东森超视 34.5,http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
+非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
+年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
 年代新闻,https://cdn.19891230.eu.org/api/Era-News/index.m3u8
 年代新闻,http://31.43.191.125:8080/restream/restream/34869
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
@@ -635,6 +701,46 @@ FAIRCHILD WEST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79
 FAITCHILD 1,http://167.88.62.43:64026/0.ts
 FAITCHILD 2,http://167.88.62.43:64022/0.ts
 FAIRCHILD 2,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=90352
+
+⬇️广东台荔枝网,#genre#
+大湾区卫视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=51
+大湾区卫视台,http://mg.hmysapp.cn:177/gdtv.php?id=51
+大湾区卫视（海外版）台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=46
+大湾区卫视（海外版）台,http://mg.hmysapp.cn:177/gdtv.php?id=46
+广东卫视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
+广东卫视台,http://mg.hmysapp.cn:177/gdtv.php?id=43
+广东珠江台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=44
+广东珠江台,http://mg.hmysapp.cn:177/gdtv.php?id=44
+广东新闻台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=45
+广东新闻台,http://mg.hmysapp.cn:177/gdtv.php?id=45
+广东民生台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=48
+广东民生台,http://mg.hmysapp.cn:177/gdtv.php?id=48
+广东体育台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=47
+广东体育台,http://mg.hmysapp.cn:177/gdtv.php?id=47
+广东少儿台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=54
+广东少儿台,http://mg.hmysapp.cn:177/gdtv.php?id=54
+广东影视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=53
+广东影视台,http://mg.hmysapp.cn:177/gdtv.php?id=53
+广东移动台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=74
+广东移动台,http://mg.hmysapp.cn:177/gdtv.php?id=74
+广东台经典剧台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=100
+广东台经典剧台,http://mg.hmysapp.cn:177/gdtv.php?id=100
+纪录片台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=94
+纪录片台,http://mg.hmysapp.cn:177/gdtv.php?id=94
+4K超高清台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=16
+4K超高清台,http://mg.hmysapp.cn:177/gdtv.php?id=16
+嘉佳卡通台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=66
+嘉佳卡通台,http://mg.hmysapp.cn:177/gdtv.php?id=66
+南方购物台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=42
+南方购物台,http://mg.hmysapp.cn:177/gdtv.php?id=42
+岭南戏曲台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=15
+岭南戏曲台,http://mg.hmysapp.cn:177/gdtv.php?id=15
+GRTN健康频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=99
+GRTN健康频道台,http://mg.hmysapp.cn:177/gdtv.php?id=99
+GRTN文化频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=75
+GRTN文化频道台,http://mg.hmysapp.cn:177/gdtv.php?id=75
+GRTN生活频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=102
+GRTN生活频道台,http://mg.hmysapp.cn:177/gdtv.php?id=102
 
 广东频道,#genre#
 广东大湾区卫视,http://173.208.234.146/live/nfws.m3u8
@@ -2080,475 +2186,505 @@ CETV-1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
 邵氏喜剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssxj
 
 📺咪咕视频,#genre#
-CCTV1综合,http://42.94.209.140:7788/608807420
-CCTV2财经,http://42.94.209.140:7788/631780532
-CCTV3综艺,http://42.94.209.140:7788/624878271
-CCTV4中文国际,http://42.94.209.140:7788/631780421
-CCTV5体育,http://42.94.209.140:7788/641886683
-CCTV5+体育赛事,http://42.94.209.140:7788/641886773
-CCTV6电影,http://42.94.209.140:7788/624878396
-CCTV7国防军事,http://42.94.209.140:7788/673168121
-CCTV8电视剧,http://42.94.209.140:7788/624878356
-CCTV9纪录,http://42.94.209.140:7788/673168140
-CCTV10科教,http://42.94.209.140:7788/624878405
-CCTV11戏曲,http://42.94.209.140:7788/667987558
-CCTV12社会与法,http://42.94.209.140:7788/673168185
-CCTV13新闻,http://42.94.209.140:7788/608807423
-CCTV14少儿,http://42.94.209.140:7788/624878440
-CCTV15音乐,http://42.94.209.140:7788/673168223
-CCTV17农业农村,http://42.94.209.140:7788/673168256
-CCTV4欧洲,http://42.94.209.140:7788/608807419
-CCTV4美洲,http://42.94.209.140:7788/608807416
-CGTN外语纪录,http://42.94.209.140:7788/609006487
-CGTN阿拉伯语,http://42.94.209.140:7788/609154345
-CGTN西班牙语,http://42.94.209.140:7788/609006450
-CGTN法语,http://42.94.209.140:7788/609006476
-CGTN俄语,http://42.94.209.140:7788/609006446
-老故事,http://42.94.209.140:7788/884121956
-发现之旅,http://42.94.209.140:7788/624878970
-中学生,http://42.94.209.140:7788/708869532
-CGTN,http://42.94.209.140:7788/609017205
-赛事最经典,http://42.94.209.140:7788/646596895
-体坛名栏汇,http://42.94.209.140:7788/629943305
-四海钓鱼,http://42.94.209.140:7788/637444975
-陕西体育休闲频道,http://42.94.209.140:7788/956909356
-24小时城市联赛轮播台,http://42.94.209.140:7788/915512915
-武术世界,http://42.94.209.140:7788/958475359
-快乐垂钓,http://42.94.209.140:7788/961930263
-东方卫视,http://42.94.209.140:7788/651632648
-江苏卫视,http://42.94.209.140:7788/623899368
-广东卫视,http://42.94.209.140:7788/608831231
-北京卫视,http://42.94.209.140:7788/630287636
-辽宁卫视,http://42.94.209.140:7788/630291707
-河北卫视,http://42.94.209.140:7788/962042070
-江西卫视,http://42.94.209.140:7788/783847495
-河南卫视,http://42.94.209.140:7788/790187291
-陕西卫视,http://42.94.209.140:7788/738910838
-大湾区卫视,http://42.94.209.140:7788/608917627
-湖北卫视,http://42.94.209.140:7788/947472496
-吉林卫视,http://42.94.209.140:7788/947472500
-青海卫视,http://42.94.209.140:7788/947472506
-东南卫视,http://42.94.209.140:7788/849116810
-海南卫视,http://42.94.209.140:7788/947472502
-海峡卫视,http://42.94.209.140:7788/849119120
-中国农林卫视,http://42.94.209.140:7788/956904896
-兵团卫视,http://42.94.209.140:7788/956923145
-宁夏卫视,http://42.94.209.140:7788/738910535
-重庆卫视,http://42.94.209.140:7788/738910914
-三沙卫视,http://42.94.209.140:7788/961023778
-上海新闻综合,http://42.94.209.140:7788/651632657
-上视东方影视,http://42.94.209.140:7788/617290047
-上海第一财经,http://42.94.209.140:7788/608780988
-南京新闻综合频道,http://42.94.209.140:7788/838109047
-南京教科频道,http://42.94.209.140:7788/838153729
-南京十八频道,http://42.94.209.140:7788/838151753
-体育休闲频道,http://42.94.209.140:7788/626064707
-江苏城市频道,http://42.94.209.140:7788/626064714
-江苏国际,http://42.94.209.140:7788/626064674
-江苏教育,http://42.94.209.140:7788/628008321
-江苏影视频道,http://42.94.209.140:7788/626064697
-江苏综艺频道,http://42.94.209.140:7788/626065193
-公共新闻频道,http://42.94.209.140:7788/626064693
-盐城新闻综合,http://42.94.209.140:7788/639731825
-淮安新闻综合,http://42.94.209.140:7788/639731826
-泰州新闻综合,http://42.94.209.140:7788/639731818
-连云港新闻综合,http://42.94.209.140:7788/639731715
-宿迁新闻综合,http://42.94.209.140:7788/639731832
-徐州新闻综合,http://42.94.209.140:7788/639731747
-优漫卡通频道,http://42.94.209.140:7788/626064703
-江阴新闻综合,http://42.94.209.140:7788/955227979
-南通新闻综合,http://42.94.209.140:7788/955227985
-宜兴新闻综合,http://42.94.209.140:7788/955227996
-溧水新闻综合,http://42.94.209.140:7788/639737327
-陕西银龄频道,http://42.94.209.140:7788/956909362
-陕西都市青春频道,http://42.94.209.140:7788/956909358
-陕西秦腔频道,http://42.94.209.140:7788/956909303
-陕西新闻资讯频道,http://42.94.209.140:7788/956909289
-财富天下,http://42.94.209.140:7788/956923159
-镇江新闻综合,http://42.94.209.140:7788/639731783
-海南广播电视总台新闻频道,http://42.94.209.140:7788/962067517
-海南广播电视总台自贸频道,http://42.94.209.140:7788/962045226
-海南广播电视总台社会与法频道,http://42.94.209.140:7788/962045223
-海南广播电视总台文旅频道,http://42.94.209.140:7788/962067526
-海南广播电视总台少儿频道,http://42.94.209.140:7788/962067523
-经典香港电影,http://42.94.209.140:7788/625703337
-抗战经典影片,http://42.94.209.140:7788/617432318
-新片放映厅,http://42.94.209.140:7788/619495952
-CHC影迷电影,http://42.94.209.140:7788/952383261
-CHC动作电影,http://42.94.209.140:7788/644368714
-CHC家庭影院,http://42.94.209.140:7788/644368373
-和美乡途轮播台,http://42.94.209.140:7788/713591450
-南方影视,http://42.94.209.140:7788/614961829
-中国航天“逆袭”之路,http://42.94.209.140:7788/713600957
-中国天气,http://42.94.209.140:7788/959986621
-CETV1,http://42.94.209.140:7788/923287154
-CETV2,http://42.94.209.140:7788/923287211
-CETV4,http://42.94.209.140:7788/923287339
-山东教育,http://42.94.209.140:7788/609154353
-熊猫频道01高清,http://42.94.209.140:7788/609158151
-熊猫频道1,http://42.94.209.140:7788/608933610
-熊猫频道2,http://42.94.209.140:7788/608933640
-熊猫频道3,http://42.94.209.140:7788/608934619
-熊猫频道4,http://42.94.209.140:7788/608934721
-熊猫频道5,http://42.94.209.140:7788/608935104
-熊猫频道6,http://42.94.209.140:7788/608935797
-熊猫频道7,http://42.94.209.140:7788/609169286
-熊猫频道8,http://42.94.209.140:7788/609169287
-熊猫频道9,http://42.94.209.140:7788/609169226
-熊猫频道10,http://42.94.209.140:7788/609169285
-最强综艺趴,http://42.94.209.140:7788/629942228
-嘉佳卡通,http://42.94.209.140:7788/614952364
-经典动画大集合,http://42.94.209.140:7788/629942219
-新动漫,http://42.94.209.140:7788/961930269
-新动力量创一流,http://42.94.209.140:7788/713589837
-中华特产,http://42.94.209.140:7788/959986618
-环球旅游,http://42.94.209.140:7788/958475356
-梨园频道,http://42.94.209.140:7788/961930369
+CCTV1综合,http://mg.cttv.vip/608807420
+CCTV2财经,http://mg.cttv.vip/631780532
+CCTV3综艺,http://mg.cttv.vip/624878271
+CCTV4中文国际,http://mg.cttv.vip/631780421
+CCTV5体育,http://mg.cttv.vip/641886683
+CCTV5+体育赛事,http://mg.cttv.vip/641886773
+CCTV6电影,http://mg.cttv.vip/624878396
+CCTV7国防军事,http://mg.cttv.vip/673168121
+CCTV8电视剧,http://mg.cttv.vip/624878356
+CCTV9纪录,http://mg.cttv.vip/673168140
+CCTV10科教,http://mg.cttv.vip/624878405
+CCTV11戏曲,http://mg.cttv.vip/667987558
+CCTV12社会与法,http://mg.cttv.vip/673168185
+CCTV13新闻,http://mg.cttv.vip/608807423
+CCTV14少儿,http://mg.cttv.vip/624878440
+CCTV15音乐,http://mg.cttv.vip/673168223
+CCTV17农业农村,http://mg.cttv.vip/673168256
+CCTV4欧洲,http://mg.cttv.vip/608807419
+CCTV4美洲,http://mg.cttv.vip/608807416
+CGTN外语纪录,http://mg.cttv.vip/609006487
+CGTN阿拉伯语,http://mg.cttv.vip/609154345
+CGTN西班牙语,http://mg.cttv.vip/609006450
+CGTN法语,http://mg.cttv.vip/609006476
+CGTN俄语,http://mg.cttv.vip/609006446
+老故事,http://mg.cttv.vip/884121956
+发现之旅,http://mg.cttv.vip/624878970
+中学生,http://mg.cttv.vip/708869532
+CGTN,http://mg.cttv.vip/609017205
+东方卫视,http://mg.cttv.vip/651632648
+江苏卫视,http://mg.cttv.vip/623899368
+广东卫视,http://mg.cttv.vip/608831231
+北京卫视,http://mg.cttv.vip/630287636
+辽宁卫视,http://mg.cttv.vip/630291707
+河北卫视,http://mg.cttv.vip/962042070
+江西卫视,http://mg.cttv.vip/783847495
+河南卫视,http://mg.cttv.vip/790187291
+陕西卫视,http://mg.cttv.vip/738910838
+大湾区卫视,http://mg.cttv.vip/608917627
+湖北卫视,http://mg.cttv.vip/947472496
+吉林卫视,http://mg.cttv.vip/947472500
+青海卫视,http://mg.cttv.vip/947472506
+东南卫视,http://mg.cttv.vip/849116810
+海南卫视,http://mg.cttv.vip/947472502
+海峡卫视,http://mg.cttv.vip/849119120
+中国农林卫视,http://mg.cttv.vip/956904896
+兵团卫视,http://mg.cttv.vip/956923145
+宁夏卫视,http://mg.cttv.vip/738910535
+重庆卫视,http://mg.cttv.vip/738910914
+三沙卫视,http://mg.cttv.vip/961023778
+黑龙江卫视,http://mg.cttv.vip/738906901
+上海新闻综合,http://mg.cttv.vip/651632657
+上视东方影视,http://mg.cttv.vip/617290047
+上海第一财经,http://mg.cttv.vip/608780988
+南京新闻综合频道,http://mg.cttv.vip/838109047
+南京教科频道,http://mg.cttv.vip/838153729
+南京十八频道,http://mg.cttv.vip/838151753
+体育休闲频道,http://mg.cttv.vip/626064707
+江苏城市频道,http://mg.cttv.vip/626064714
+江苏国际,http://mg.cttv.vip/626064674
+江苏教育,http://mg.cttv.vip/628008321
+江苏影视频道,http://mg.cttv.vip/626064697
+江苏综艺频道,http://mg.cttv.vip/626065193
+公共新闻频道,http://mg.cttv.vip/626064693
+盐城新闻综合,http://mg.cttv.vip/639731825
+淮安新闻综合,http://mg.cttv.vip/639731826
+泰州新闻综合,http://mg.cttv.vip/639731818
+连云港新闻综合,http://mg.cttv.vip/639731715
+宿迁新闻综合,http://mg.cttv.vip/639731832
+徐州新闻综合,http://mg.cttv.vip/639731747
+优漫卡通频道,http://mg.cttv.vip/626064703
+江阴新闻综合,http://mg.cttv.vip/955227979
+南通新闻综合,http://mg.cttv.vip/955227985
+宜兴新闻综合,http://mg.cttv.vip/955227996
+溧水新闻综合,http://mg.cttv.vip/639737327
+陕西银龄频道,http://mg.cttv.vip/956909362
+陕西都市青春频道,http://mg.cttv.vip/956909358
+陕西秦腔频道,http://mg.cttv.vip/956909303
+陕西新闻资讯频道,http://mg.cttv.vip/956909289
+财富天下,http://mg.cttv.vip/956923159
+镇江新闻综合,http://mg.cttv.vip/639731783
+海南广播电视总台新闻频道,http://mg.cttv.vip/962067517
+海南广播电视总台自贸频道,http://mg.cttv.vip/962045226
+海南广播电视总台社会与法频道,http://mg.cttv.vip/962045223
+海南广播电视总台文旅频道,http://mg.cttv.vip/962067526
+海南广播电视总台少儿频道,http://mg.cttv.vip/962067523
+广东珠江频道,http://mg.cttv.vip/639731952
+赛事最经典,http://mg.cttv.vip/646596895
+体坛名栏汇,http://mg.cttv.vip/629943305
+四海钓鱼,http://mg.cttv.vip/637444975
+陕西体育休闲频道,http://mg.cttv.vip/956909356
+24小时城市联赛轮播台,http://mg.cttv.vip/915512915
+武术世界,http://mg.cttv.vip/958475359
+快乐垂钓,http://mg.cttv.vip/961930263
+建党105周年巡礼,http://mg.cttv.vip/713600957
+经典香港电影,http://mg.cttv.vip/625703337
+新片放映厅,http://mg.cttv.vip/619495952
+CHC影迷电影,http://mg.cttv.vip/952383261
+CHC动作电影,http://mg.cttv.vip/644368714
+CHC家庭影院,http://mg.cttv.vip/644368373
+和美乡途轮播台,http://mg.cttv.vip/713591450
+南方影视,http://mg.cttv.vip/614961829
+中国天气,http://mg.cttv.vip/959986621
+CETV1,http://mg.cttv.vip/923287154
+CETV2,http://mg.cttv.vip/923287211
+CETV4,http://mg.cttv.vip/923287339
+山东教育,http://mg.cttv.vip/609154353
+熊猫频道01高清,http://mg.cttv.vip/609158151
+熊猫频道1,http://mg.cttv.vip/608933610
+熊猫频道2,http://mg.cttv.vip/608933640
+熊猫频道3,http://mg.cttv.vip/608934619
+熊猫频道4,http://mg.cttv.vip/608934721
+熊猫频道5,http://mg.cttv.vip/608935104
+熊猫频道6,http://mg.cttv.vip/608935797
+熊猫频道7,http://mg.cttv.vip/609169286
+熊猫频道8,http://mg.cttv.vip/609169287
+熊猫频道9,http://mg.cttv.vip/609169226
+熊猫频道10,http://mg.cttv.vip/609169285
+最强综艺趴,http://mg.cttv.vip/629942228
+嘉佳卡通,http://mg.cttv.vip/614952364
+经典动画大集合,http://mg.cttv.vip/629942219
+新动力量创一流,http://mg.cttv.vip/713589837
+中华特产,http://mg.cttv.vip/959986618
+环球旅游,http://mg.cttv.vip/958475356
+梨园频道,http://mg.cttv.vip/961930369
 
-ysift55 LOS ANGELES,#genre#
-ABC 7 KABC,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/213872.ts
-CBS 2 KCBS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/213933.ts
-CBS 9 KCAL,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/213994.ts
-CBSN LOS ANGELES,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032473.ts
-NBC 4 KNBC,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/214133.ts
-FOX 11 KTTV,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/214418.ts
-KTLA 5,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
-KTLA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/30435.ts
-SPECTRUM NEWS 1 SO CAL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
+vca LOS ANGELES,#genre#
+ABC 7 KABC,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213872.ts
+CBS 2 KCBS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213933.ts
+CBS 9 KCAL,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213994.ts
+CBSN LOS ANGELES,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032473.ts
+NBC 4 KNBC,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/214133.ts
+FOX 11 KTTV,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/214418.ts
+KTLA 5,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
+KTLA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/30435.ts
+SPECTRUM NEWS 1 SO CAL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
 
-ysift55 NEWS,#genre#
-7 NEWS BOSTON (WHDH) HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/910812.ts
-ABC 13 HOUSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71638.ts
-ABC NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/248840.ts
-ACCU WEATHER UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71503.ts
-AL JAZEERA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/243953.ts
-BBC WORLD NEWS UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71484.ts
-BBC NEWS FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1382478.ts
-BEK SPORTS NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032478.ts
-BLAZE TV HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1088233.ts
-BLOOMBERG+ UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/271345.ts
-BLOOMBERG TV+ FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/792246.ts
-BLOOMBERG HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71498.ts
-C-SPAN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71506.ts
-C-SPAN 2 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71507.ts
-C-SPAN 3 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1298269.ts
-CBSN BAY AREA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032468.ts
-CBSN BOSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032469.ts
-CBSN CHICAGO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032470.ts
-CBSN DALLAS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032471.ts
-CBSN DENVER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032472.ts
-CBSN MINNESOTA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032474.ts
-CBSN NEW YORK HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032475.ts
-CBSN PHILADELPHIA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032476.ts
-CBSN PITTSBURGH HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032477.ts
-CBS NEWS BOSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/364778.ts
-CBS NEWS DETROIT FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/364781.ts
-CBS 11 HOUSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71672.ts
-CHEDDAR BUSINESS FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71499.ts
-CHICAGO NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063018.ts
-CNBC HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71485.ts
-CNBC WORLD HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71492.ts
-CNN UHD+,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/76564.ts
-CNN UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71493.ts
-CNN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/72329.ts
-CNN INTERNATIONAL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71486.ts
-DEFIANCE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/277136.ts
-ESTRELLA NEWS FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/792250.ts
-FOX 26 HOUSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71620.ts
-FOX BUSINESS NETWORK HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71494.ts
-FOX NEWS LIVE NOW HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/957038.ts
-FOX NEWS CHANNEL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71487.ts
-FOX NEWS CHANNEL [BK] HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1084575.ts
-FOX WEATHER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/521134.ts
-FREE SPEECH HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/657920.ts
-HLN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71367.ts
-I24 NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/906943.ts
-INFOWARS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1086616.ts
-KTLA 5 LOS ANGELES HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
-MS NOW HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71491.ts
-MS NOW HD [BK],http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1383250.ts
-NBC NEWS NOW UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/232800.ts
-NBC 2 HOUSTON TX HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71585.ts
-NBC CHICAGO NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063020.ts
-NBC DATELINE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1281001.ts
-NBC LOS ANGELES NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063022.ts
-NBC LOS ANGLES NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063014.ts
-NBC PHILADELPHIA NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063024.ts
-NBC PHILEDELPHIA NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063015.ts
-NBC WASHINGTON DC NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1063025.ts
-NBC LX HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/275009.ts
-NE CABLE NEWS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71501.ts
-NEWS 12 LONG ISLAND UHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/181244.ts
-NEWS 12 HUDSON VALLEY FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1301743.ts
-NEWS 12 BROOKLYN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/267018.ts
-NEWS 12 CONNECTICUT HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/276944.ts
-NEWS 12 THE BRONX HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/332937.ts
-NEWS 12 WESTCHESTER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/181243.ts
-NEWS 9 SAN DIEGO (KUSI) HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1345058.ts
-NEWS 25 BOSTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/214461.ts
-NEWS 69 PHILADELPHIA (WFMZ) SD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/767859.ts
-NEW JERSEY NEWS 12 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1011739.ts
-NEWSMAX TV HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/169717.ts
-NEWSNATION HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/332166.ts
-ONE AMERICA NEWS NETWORK HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71483.ts
-PIX11 (WPIX) NEW YORK HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/984840.ts
-REAL AMERICA'S VOICE FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1282170.ts
-RT NEWS AMERICA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/773812.ts
-SCRIPPS NEWS FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/792253.ts
-SPECTRUM NEWS 13 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/974332.ts
-SPECTRUM NEWS NY1 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1200218.ts
-THE FIRST TV FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1403615.ts
-THE WEATHER CHANNEL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71504.ts
-THE SPOT 66 (WXPX) TAMPA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1379606.ts
-TYT NETWORK HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1032479.ts
-UNIVISION 45 HOUSTON TX HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/271349.ts
-VEGAS34 (KMCC) LAS VEGAS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1408604.ts
-WEATHER NATION HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71489.ts
-WGN 9 CHICAGO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/330207.ts
-WSVN7 MIAMI HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1172727.ts
-WPIX 11 New York HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/984812.ts
+vca NEWS,#genre#
+7 NEWS BOSTON (WHDH) HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/910812.ts
+ABC 13 HOUSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71638.ts
+ABC NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/248840.ts
+ACCU WEATHER UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71503.ts
+AL JAZEERA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/243953.ts
+BBC WORLD NEWS UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71484.ts
+BBC NEWS FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1382478.ts
+BEK SPORTS NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032478.ts
+BLAZE TV HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1088233.ts
+BLOOMBERG+ UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/271345.ts
+BLOOMBERG TV+ FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792246.ts
+BLOOMBERG HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71498.ts
+C-SPAN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71506.ts
+C-SPAN 2 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71507.ts
+C-SPAN 3 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1298269.ts
+CBSN BAY AREA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032468.ts
+CBSN BOSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032469.ts
+CBSN CHICAGO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032470.ts
+CBSN DALLAS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032471.ts
+CBSN DENVER HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032472.ts
+CBSN MINNESOTA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032474.ts
+CBSN NEW YORK HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032475.ts
+CBSN PHILADELPHIA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032476.ts
+CBSN PITTSBURGH HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032477.ts
+CBS NEWS BOSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/364778.ts
+CBS NEWS DETROIT FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/364781.ts
+CBS 11 HOUSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71672.ts
+CHEDDAR BUSINESS FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71499.ts
+CHICAGO NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063018.ts
+CNBC HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71485.ts
+CNBC WORLD HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71492.ts
+CNN UHD+,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/76564.ts
+CNN UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71493.ts
+CNN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/72329.ts
+CNN INTERNATIONAL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71486.ts
+DEFIANCE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/277136.ts
+ESTRELLA NEWS FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792250.ts
+FOX 26 HOUSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71620.ts
+FOX BUSINESS NETWORK HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71494.ts
+FOX NEWS LIVE NOW HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/957038.ts
+FOX NEWS CHANNEL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71487.ts
+FOX NEWS CHANNEL [BK] HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1084575.ts
+FOX WEATHER HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/521134.ts
+FREE SPEECH HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/657920.ts
+HLN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71367.ts
+I24 NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/906943.ts
+INFOWARS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1086616.ts
+KTLA 5 LOS ANGELES HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
+MS NOW HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71491.ts
+MS NOW HD [BK],http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1383250.ts
+NBC NEWS NOW UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/232800.ts
+NBC 2 HOUSTON TX HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71585.ts
+NBC CHICAGO NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063020.ts
+NBC DATELINE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1281001.ts
+NBC LOS ANGELES NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063022.ts
+NBC LOS ANGLES NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063014.ts
+NBC PHILADELPHIA NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063024.ts
+NBC PHILEDELPHIA NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063015.ts
+NBC WASHINGTON DC NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063025.ts
+NBC LX HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/275009.ts
+NE CABLE NEWS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71501.ts
+NEWS 12 LONG ISLAND UHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/181244.ts
+NEWS 12 HUDSON VALLEY FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1301743.ts
+NEWS 12 BROOKLYN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/267018.ts
+NEWS 12 CONNECTICUT HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/276944.ts
+NEWS 12 THE BRONX HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/332937.ts
+NEWS 12 WESTCHESTER HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/181243.ts
+NEWS 9 SAN DIEGO (KUSI) HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1345058.ts
+NEWS 25 BOSTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/214461.ts
+NEWS 69 PHILADELPHIA (WFMZ) SD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/767859.ts
+NEW JERSEY NEWS 12 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1011739.ts
+NEWSMAX TV HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/169717.ts
+NEWSNATION HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/332166.ts
+ONE AMERICA NEWS NETWORK HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71483.ts
+PIX11 (WPIX) NEW YORK HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/984840.ts
+REAL AMERICA'S VOICE FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1282170.ts
+RT NEWS AMERICA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/773812.ts
+SCRIPPS NEWS FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792253.ts
+SPECTRUM NEWS 13 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/974332.ts
+SPECTRUM NEWS NY1 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1200218.ts
+THE FIRST TV FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1403615.ts
+THE WEATHER CHANNEL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71504.ts
+THE SPOT 66 (WXPX) TAMPA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1379606.ts
+TYT NETWORK HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032479.ts
+UNIVISION 45 HOUSTON TX HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/271349.ts
+VEGAS34 (KMCC) LAS VEGAS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1408604.ts
+WEATHER NATION HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71489.ts
+WGN 9 CHICAGO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/330207.ts
+WSVN7 MIAMI HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1172727.ts
+WPIX 11 New York HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/984812.ts
 
-ysift55 SPECTRUM NETWORK,#genre#
-SPECTRUM HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284260.ts
-SPECTRUM XCAST HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284319.ts
-SPECTRUM XCAST 2 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284318.ts
-SPECTRUM XCAST 3 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284320.ts
-SPECTRUM DEPORTES LA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284261.ts
-SPECTRUM LOCAL 77 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284262.ts
-SPECTRUM NEWS - (NEW YORK) ROCHESTER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284266.ts
-SPECTRUM NEWS - ALBANY CAPITAL REGION HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284267.ts
-SPECTRUM NEWS - AUSTIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284268.ts
-SPECTRUM NEWS - HUDSON VALLEY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284269.ts
-SPECTRUM NEWS - NY1 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284270.ts
-SPECTRUM NEWS 1 ALBANY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284291.ts
-SPECTRUM NEWS 1 BUFFALO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284292.ts
-SPECTRUM NEWS 1 CAROLINAS MOUNTAIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284293.ts
-SPECTRUM NEWS 1 CHARLOTTE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284272.ts
-SPECTRUM NEWS 1 CHARLOTTE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284294.ts
-SPECTRUM NEWS 1 CINCINNATI HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284283.ts
-SPECTRUM NEWS 1 CLEVELAND/AKRON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284284.ts
-SPECTRUM NEWS 1 COASTAL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284273.ts
-SPECTRUM NEWS 1 COLUMBUS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284285.ts
-SPECTRUM NEWS 1 COVINGTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284277.ts
-SPECTRUM NEWS 1 DALLAS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284276.ts
-SPECTRUM NEWS 1 DALLAS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284295.ts
-SPECTRUM NEWS 1 DALLAS -FT WORTH HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284286.ts
-SPECTRUM NEWS 1 DAYTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284287.ts
-SPECTRUM NEWS 1 EL PASO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284296.ts
-SPECTRUM NEWS 1 EL PASO TEXAS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284288.ts
-SPECTRUM NEWS 1 EVANSVILLE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284278.ts
-SPECTRUM NEWS 1 HUDSON VALLEY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284297.ts
-SPECTRUM NEWS 1 KANSAS CITY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284289.ts
-SPECTRUM NEWS 1 KANSAS CITY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284298.ts
-SPECTRUM NEWS 1 LEXINGTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284279.ts
-SPECTRUM NEWS 1 LOUISVILLE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284280.ts
-SPECTRUM NEWS 1 MILWAUKEE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284265.ts
-SPECTRUM NEWS 1 MOUNTAIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284274.ts
-SPECTRUM NEWS 1 OHIO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284299.ts
-SPECTRUM NEWS 1 PITTSFIELD HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284281.ts
-SPECTRUM NEWS 1 PITTSFIELD HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284300.ts
-SPECTRUM NEWS 1 RALEIGH HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284275.ts
-SPECTRUM NEWS 1 RALEIGH HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284301.ts
-SPECTRUM NEWS 1 ROTX HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284302.ts
-SPECTRUM NEWS 1 SAN ANTONIO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284271.ts
-SPECTRUM NEWS 1 SO CAL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
-SPECTRUM NEWS 1 SPRINGFIELD HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284282.ts
-SPECTRUM NEWS 1 SPRINGFIELD HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284303.ts
-SPECTRUM NEWS 1 WILMINGTON HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284304.ts
-SPECTRUM NEWS 1 WISCONSIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284305.ts
-SPECTRUM NEWS 9 BAY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1370142.ts
-SPECTRUM NEWS AUSTIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284306.ts
-SPECTRUM NEWS MAINE HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284307.ts
-SPECTRUM NEWS MO ST LOUIS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284308.ts
-SPECTRUM NEWS SAN ANTONIO HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284309.ts
-SPECTRUM NEWS ST LOUIS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284310.ts
-SPECTRUM NOTICIAS NY1 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284311.ts
-SPECTRUM RADAR HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284312.ts
-SPECTRUM SPORTS 1 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284313.ts
-SPECTRUM SPORTS 2 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284314.ts
-SPECTRUM SPORTSNET LA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284315.ts
-SPECTRUM SURF CHANNEL HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284316.ts
-SPECTRUM TRAFFIC ALBANY HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1284317.ts
+vca SPECTRUM NETWORK,#genre#
+SPECTRUM HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284260.ts
+SPECTRUM XCAST HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284319.ts
+SPECTRUM XCAST 2 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284318.ts
+SPECTRUM XCAST 3 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284320.ts
+SPECTRUM DEPORTES LA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284261.ts
+SPECTRUM LOCAL 77 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284262.ts
+SPECTRUM NEWS - (NEW YORK) ROCHESTER HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284266.ts
+SPECTRUM NEWS - ALBANY CAPITAL REGION HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284267.ts
+SPECTRUM NEWS - AUSTIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284268.ts
+SPECTRUM NEWS - HUDSON VALLEY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284269.ts
+SPECTRUM NEWS - NY1 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284270.ts
+SPECTRUM NEWS 1 ALBANY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284291.ts
+SPECTRUM NEWS 1 BUFFALO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284292.ts
+SPECTRUM NEWS 1 CAROLINAS MOUNTAIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284293.ts
+SPECTRUM NEWS 1 CHARLOTTE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284272.ts
+SPECTRUM NEWS 1 CHARLOTTE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284294.ts
+SPECTRUM NEWS 1 CINCINNATI HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284283.ts
+SPECTRUM NEWS 1 CLEVELAND/AKRON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284284.ts
+SPECTRUM NEWS 1 COASTAL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284273.ts
+SPECTRUM NEWS 1 COLUMBUS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284285.ts
+SPECTRUM NEWS 1 COVINGTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284277.ts
+SPECTRUM NEWS 1 DALLAS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284276.ts
+SPECTRUM NEWS 1 DALLAS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284295.ts
+SPECTRUM NEWS 1 DALLAS -FT WORTH HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284286.ts
+SPECTRUM NEWS 1 DAYTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284287.ts
+SPECTRUM NEWS 1 EL PASO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284296.ts
+SPECTRUM NEWS 1 EL PASO TEXAS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284288.ts
+SPECTRUM NEWS 1 EVANSVILLE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284278.ts
+SPECTRUM NEWS 1 HUDSON VALLEY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284297.ts
+SPECTRUM NEWS 1 KANSAS CITY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284289.ts
+SPECTRUM NEWS 1 KANSAS CITY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284298.ts
+SPECTRUM NEWS 1 LEXINGTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284279.ts
+SPECTRUM NEWS 1 LOUISVILLE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284280.ts
+SPECTRUM NEWS 1 MILWAUKEE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284265.ts
+SPECTRUM NEWS 1 MOUNTAIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284274.ts
+SPECTRUM NEWS 1 OHIO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284299.ts
+SPECTRUM NEWS 1 PITTSFIELD HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284281.ts
+SPECTRUM NEWS 1 PITTSFIELD HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284300.ts
+SPECTRUM NEWS 1 RALEIGH HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284275.ts
+SPECTRUM NEWS 1 RALEIGH HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284301.ts
+SPECTRUM NEWS 1 ROTX HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284302.ts
+SPECTRUM NEWS 1 SAN ANTONIO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284271.ts
+SPECTRUM NEWS 1 SO CAL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
+SPECTRUM NEWS 1 SPRINGFIELD HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284282.ts
+SPECTRUM NEWS 1 SPRINGFIELD HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284303.ts
+SPECTRUM NEWS 1 WILMINGTON HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284304.ts
+SPECTRUM NEWS 1 WISCONSIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284305.ts
+SPECTRUM NEWS 9 BAY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1370142.ts
+SPECTRUM NEWS AUSTIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284306.ts
+SPECTRUM NEWS MAINE HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284307.ts
+SPECTRUM NEWS MO ST LOUIS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284308.ts
+SPECTRUM NEWS SAN ANTONIO HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284309.ts
+SPECTRUM NEWS ST LOUIS HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284310.ts
+SPECTRUM NOTICIAS NY1 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284311.ts
+SPECTRUM RADAR HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284312.ts
+SPECTRUM SPORTS 1 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284313.ts
+SPECTRUM SPORTS 2 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284314.ts
+SPECTRUM SPORTSNET LA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284315.ts
+SPECTRUM SURF CHANNEL HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284316.ts
+SPECTRUM TRAFFIC ALBANY HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284317.ts
 
-ysift55 HK,#genre#
-无线新闻,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/616461.ts
-明珠台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052638.ts
-TVB娱乐新闻台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052635.ts
-千禧经典台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052632.ts
-凤凰中文,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052575.ts
-凤凰资讯,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269823.ts
-凤凰美洲台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269828.ts
-凤凰美洲台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269822.ts
-天映频道,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052448.ts
-TVB1,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269834.ts
-TVBJ1,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269835.ts
-TVBe,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269832.ts
-TVB DRAMA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269830.ts
-NOW HK PREMIER SPORTS 1 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748430.ts
-NOW HK PREMIER SPORTS 2 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748431.ts
-NOW HK PREMIER SPORTS 3 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748432.ts
-NOW HK PREMIER SPORTS 4 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748433.ts
-NOW HK PREMIER SPORTS 5 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748434.ts
-NOW HK PREMIER SPORTS 6 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748435.ts
-NOW HK PREMIER SPORTS 7 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748436.ts
-NOW HK PREMIER SPORTS 8 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/748437.ts
+vca HK,#genre#
+无线新闻,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/616461.ts
+明珠台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052638.ts
+TVB娱乐新闻台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052635.ts
+千禧经典台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052632.ts
+凤凰中文,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052575.ts
+凤凰资讯,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269823.ts
+凤凰美洲台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269828.ts
+凤凰美洲台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269822.ts
+天映频道,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052448.ts
+TVB1,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269834.ts
+TVBJ1,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269835.ts
+TVBe,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269832.ts
+TVB DRAMA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269830.ts
+NOW HK PREMIER SPORTS 1 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748430.ts
+NOW HK PREMIER SPORTS 2 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748431.ts
+NOW HK PREMIER SPORTS 3 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748432.ts
+NOW HK PREMIER SPORTS 4 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748433.ts
+NOW HK PREMIER SPORTS 5 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748434.ts
+NOW HK PREMIER SPORTS 6 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748435.ts
+NOW HK PREMIER SPORTS 7 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748436.ts
+NOW HK PREMIER SPORTS 8 FHD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748437.ts
 
-ysift55 CHINA,#genre#
-CCTV 4,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/957712.ts
-CCTV 4 美洲,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269826.ts
-CCTV-OPERA HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269824.ts
-CCTV-ENTERTAINMENT HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269825.ts
-CGTN-ESPANOL,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269816.ts
-CGTN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269817.ts
-BABYTV MANDARIN HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269827.ts
-CHINA MOVIE CHANNEL,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269813.ts
-GUANGDONG SOUTHERN TV SD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269819.ts
-浙江国际,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269818.ts
-江苏國際,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269807.ts
-北京國際,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269814.ts
-東方國際,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269815.ts
-湖南國際,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269812.ts
-安徽國際,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269810.ts
-长城精品频道,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269821.ts
-华厦电视台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269808.ts
-海峡卫视,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
-深圳国际,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269811.ts
+vca CHINA,#genre#
+CCTV 4,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/957712.ts
+CCTV 4 美洲,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269826.ts
+CCTV-OPERA HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269824.ts
+CCTV-ENTERTAINMENT HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269825.ts
+CGTN-ESPANOL,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269816.ts
+CGTN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269817.ts
+BABYTV MANDARIN HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269827.ts
+CHINA MOVIE CHANNEL,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269813.ts
+GUANGDONG SOUTHERN TV SD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269819.ts
+浙江国际,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269818.ts
+江苏國際,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269807.ts
+北京國際,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269814.ts
+東方國際,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269815.ts
+湖南國際,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269812.ts
+安徽國際,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269810.ts
+长城精品频道,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269821.ts
+华厦电视台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269808.ts
+海峡卫视,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
+深圳国际,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269811.ts
 
-ysift55 TAIWAN,#genre#.ts
-东森美洲,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269923.ts
-东森卫视,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269926.ts
-东森财经,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269924.ts
-东森戲劇,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269925.ts
-东森中國,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269927.ts
-台視新闻,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269922.ts
-台視綜合,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269928.ts
-华视美洲,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269929.ts
-美國城市衛視ICITI,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269919.ts
-SKYLINK TELEVISION HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269921.ts
-SKYLINK TELEVISION 2 HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269920.ts
-TVBS ASIA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269833.ts
-TVBS ASIA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269918.ts
-TVBS ASIA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052643.ts
-YOYO TV,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269917.ts
+vca TAIWAN,#genre#.ts
+东森美洲,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269923.ts
+东森卫视,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269926.ts
+东森财经,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269924.ts
+东森戲劇,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269925.ts
+东森中國,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269927.ts
+台視新闻,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269922.ts
+台視綜合,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269928.ts
+华视美洲,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269929.ts
+美國城市衛視ICITI,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269919.ts
+SKYLINK TELEVISION HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269921.ts
+SKYLINK TELEVISION 2 HD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269920.ts
+TVBS ASIA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269833.ts
+TVBS ASIA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269918.ts
+TVBS ASIA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052643.ts
+YOYO TV,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269917.ts
 
-ysift55 ASIA,#genre#
-Astro欢喜台,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052397.ts
-ALJAZEERA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052534.ts
-BBC WORLD NEWS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/543290.ts
-BLOOMBERG,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/543286.ts
-CHANNEL 5 SG,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/986278.ts
-CHANNEL 8 SG,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/986282.ts
-CHANNEL U SG,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/986286.ts
-CNA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052455.ts
-CNBC ASIA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052459.ts
-CNN,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052462.ts
-DW,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052485.ts
-FRANCE 24,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052494.ts
-KBS WORLD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/543274.ts
-NHK WORLD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1003472.ts
-NHK WORLD PREMIUM,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1003470.ts
-SKY NEWS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052585.ts
-BEIN SPOTYS 1,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052432.ts
-BEIN SPOTYS 2,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052426.ts
-BEIN SPOTYS 3,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052430.ts
-ASTRO PREMIER LEAGUE,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/955661.ts
-ASTRO PREMIER LEAGUE 2,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/955663.ts
-ASTRO PREMIER LEAGUE 4,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/955665.ts
-ASTRO ARENA,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052376.ts
-ASTRO ARENA 2,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052374.ts
-ASTRO CRICKET,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1274760.ts
-A-SPORTS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1292018.ts
-FOX SPORTS 501,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1274758.ts
-NBA TV,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1380370.ts
-ONE SPORTS+,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/543261.ts
-ONE SPORTS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/543262.ts
-PTV SPORTS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1274771.ts
-SKY SPORTS CRICKET,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1274763.ts
-SUPERSPORT CRICKET,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1274762.ts
-TEN SPORTS,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/129201.ts
+vca ASIA,#genre#
+Astro欢喜台,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052397.ts
+ALJAZEERA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052534.ts
+BBC WORLD NEWS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543290.ts
+BLOOMBERG,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543286.ts
+CHANNEL 5 SG,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986278.ts
+CHANNEL 8 SG,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986282.ts
+CHANNEL U SG,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986286.ts
+CNA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052455.ts
+CNBC ASIA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052459.ts
+CNN,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052462.ts
+DW,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052485.ts
+FRANCE 24,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052494.ts
+KBS WORLD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543274.ts
+NHK WORLD,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1003472.ts
+NHK WORLD PREMIUM,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1003470.ts
+SKY NEWS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052585.ts
+BEIN SPOTYS 1,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052432.ts
+BEIN SPOTYS 2,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052426.ts
+BEIN SPOTYS 3,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052430.ts
+ASTRO PREMIER LEAGUE,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955661.ts
+ASTRO PREMIER LEAGUE 2,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955663.ts
+ASTRO PREMIER LEAGUE 4,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955665.ts
+ASTRO ARENA,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052376.ts
+ASTRO ARENA 2,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052374.ts
+ASTRO CRICKET,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274760.ts
+A-SPORTS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1292018.ts
+FOX SPORTS 501,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274758.ts
+NBA TV,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1380370.ts
+ONE SPORTS+,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543261.ts
+ONE SPORTS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543262.ts
+PTV SPORTS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274771.ts
+SKY SPORTS CRICKET,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274763.ts
+SUPERSPORT CRICKET,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274762.ts
+TEN SPORTS,http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/129201.ts
 
-ky.ogtv NEWS,#genre#
-KABC,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671409.ts
-KABC,http://limited-names.com/live/brendan1/brendan1/517452.ts
-KCAL,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671521.ts
-KCAL,http://limited-names.com/live/brendan1/brendan1/517581.ts
-CBSN LAX,http://limited-names.com/live/brendan1/brendan1/399827.ts
-KCBS,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671531.ts
-KCBS,http://limited-names.com/live/brendan1/brendan1/517519.ts
-KTLA,http://limited-names.com/live/brendan1/brendan1/517786.ts
-KTLA,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/672168.ts
-KNBC,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/672349.ts
-KNBC,http://limited-names.com/live/brendan1/brendan1/517814.ts
-KTTV,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/672083.ts
-KTTV,http://limited-names.com/live/brendan1/brendan1/517267.ts
-SPECTRUM NEWS 1 LOS ANGELES,http://limited-names.com/live/brendan1/brendan1/2882221.ts
-ABC NEWS LIVE,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671679.ts
+kskytv NEWS,#genre#
+KABC,http://kstv.us:8080/live/stephanierb/5494609031/49267.ts
+KABC,http://kytv.xyz:80/live/brendan1/brendan1/517452.ts
+KCAL,http://kstv.us:8080/live/stephanierb/5494609031/49268.ts
+KCAL,http://kytv.xyz:80/live/brendan1/brendan1/517581.ts
+CBSN LAX,http://kytv.xyz:80/live/brendan1/brendan1/399827.ts
+KCBS,http://kstv.us:8080/live/stephanierb/5494609031/49269.ts
+KCBS,http://kytv.xyz:80/live/brendan1/brendan1/517519.ts
+KTLA,http://kstv.us:8080/live/stephanierb/5494609031/49270.ts
+KTLA,http://kytv.xyz:80/live/brendan1/brendan1/517786.ts
+KNBC,http://kstv.us:8080/live/stephanierb/5494609031/49272.ts
+KNBC,http://kytv.xyz:80/live/brendan1/brendan1/517814.ts
+KTTV,http://kstv.us:8080/live/stephanierb/5494609031/49282.ts
+KTTV,http://kytv.xyz:80/live/brendan1/brendan1/517267.ts
+SPECTRUM NEWS 1 LOS ANGELES,http://kytv.xyz:80/live/brendan1/brendan1/2882221.ts
+ABC NEWS LIVE,http://kstv.us:8080/live/stephanierb/5494609031/15967.ts
 ABC NEWS LIVE,http://kytv.xyz:80/live/brendan1/brendan1/648323.ts
-ACCU WEATHER,http://limited-names.com/live/brendan1/brendan1/175785.ts
-ALJAZEERA,http://limited-names.com/live/brendan1/brendan1/499315.ts
-BBC NEWS,http://limited-names.com/live/brendan1/brendan1/1847083.ts
-CBS NEWS 24/7,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/855972.ts
+ACCU WEATHER,http://kytv.xyz:80/live/brendan1/brendan1/175785.ts
+ALJAZEERA,http://kstv.us:8080/live/stephanierb/5494609031/23361.ts
+ALJAZEERA,http://kytv.xyz:80/live/brendan1/brendan1/499315.ts
+BBC NEWS,http://kstv.us:8080/live/stephanierb/5494609031/47743.ts
+BBC NEWS,http://kytv.xyz:80/live/brendan1/brendan1/1847083.ts
+Bloomberg TV,http://kstv.us:8080/live/stephanierb/5494609031/15958.ts
+Bloomberg TV,http://kytv.xyz:80/live/brendan1/brendan1/1852103.ts
+CBC NEWS,http://kstv.us:8080/live/stephanierb/5494609031/40760.ts
+CBC NEWS,http://kytv.xyz:80/live/brendan1/brendan1/1852103.ts
 CBS NEWS 24/7,http://kytv.xyz:80/live/brendan1/brendan1/517979.ts
-CNN,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671669.ts
+CGTN,http://kytv.xyz:80/live/brendan1/brendan1/399827.ts
+CNN,http://kstv.us:8080/live/stephanierb/5494609031/15934.ts
 CNN,http://kytv.xyz:80/live/brendan1/brendan1/1846753.ts
-CNN INTL,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/431339.ts
+CNN INTL,http://kstv.us:8080/live/stephanierb/5494609031/40747.ts
 CNN INTL,http://kytv.xyz:80/live/brendan1/brendan1/181884.ts
+CNN INTL,http://kstv.us:8080/live/stephanierb/5494609031/15902.ts
+CNBC,http://kstv.us:8080/live/stephanierb/5494609031/15902.ts
 CNBC,http://kytv.xyz:80/live/brendan1/brendan1/943540.ts
-FOX BUSINESS,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671667.ts
+CP24,http://kstv.us:8080/live/stephanierb/5494609031/40740.ts
+CP24,http://kytv.xyz:80/live/brendan1/brendan1/208975.ts
+FOX BUSINESS,http://kstv.us:8080/live/stephanierb/5494609031/23320.ts
 FOX BUSINESS,http://kytv.xyz:80/live/brendan1/brendan1/2209769.ts
-FOX NEWS,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671650.ts
+FOX NEWS,http://kstv.us:8080/live/stephanierb/5494609031/22530.ts
 FOX NEWS,http://kytv.xyz:80/live/brendan1/brendan1/648545.ts
-FOX WEATHER,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671665.ts
 FOX WEATHER,http://kytv.xyz:80/live/brendan1/brendan1/2567237.ts
 FRANCE 24,http://kytv.xyz:80/live/brendan1/brendan1/189950.ts
-MSNBC,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671663.ts
+MSNBC,http://kstv.us:8080/live/stephanierb/5494609031/22506.ts
 MSNBC,http://kytv.xyz:80/live/brendan1/brendan1/228579.ts
 NBC NEWS NOW,http://kytv.xyz:80/live/brendan1/brendan1/189950.ts
+NEWSNATION,http://kstv.us:8080/live/stephanierb/5494609031/23232.ts
+NEWSNATION,http://kytv.xyz:80/live/brendan1/brendan1/175977.ts
+NEWSMAX,http://kstv.us:8080/live/stephanierb/5494609031/47552.ts
+NEWSMAX,http://kytv.xyz:80/live/brendan1/brendan1/391595.ts
+RT NEWS,http://kstv.us:8080/live/stephanierb/5494609031/23259.ts
 RT NEWS,http://kytv.xyz:80/live/brendan1/brendan1/2310343.ts
+RTE NEWS,http://kstv.us:8080/live/stephanierb/5494609031/47806.ts
 RTE NEWS,http://kytv.xyz:80/live/brendan1/brendan1/189995.ts
+SKY NEWS,http://kstv.us:8080/live/stephanierb/5494609031/47831.ts
 SKY NEWS,http://kytv.xyz:80/live/brendan1/brendan1/1383051.ts
-THE WEATHER CHANNEL,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671654.ts
+TRT WORLD,http://kytv.xyz:80/live/1Ray1842/xWtyyTVfFY/848963.ts
+THE WEATHER CHANNEL,http://kstv.us:8080/live/stephanierb/5494609031/22464.ts
 THE WEATHER CHANNEL,http://kytv.xyz:80/live/brendan1/brendan1/175945.ts
 
-primestreams LOS ANGELES,#genre#
-ABC KABC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109800.ts
-CBS KCAL,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109404.ts
-CBS KCBS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109405.ts
-CW KTLA,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98469.ts
-FOX KTTV,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109511.ts
-NBC KNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109603.ts
-
-primestreams NEWS,#genre#
-ABC News Live,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119030.ts
-AccuWeather,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/114265.ts
-Aljazeera,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119442.ts
-BBC America,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1329.ts
-BBC World News,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109111.ts
-Bloomberg,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30274.ts
-CCTV4,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119452.ts
-CGTN Documentary,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/110127.ts
-CNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1346.ts
-CNBC World,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/91153.ts
-CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1347.ts
-CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/36923.ts
-CNN INTERNATIONAL,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109883.ts
-Fox Business,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/27167.ts
-Fox News,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/31684.ts
-Fox Weather,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118687.ts
-France 24,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119471.ts
-HLN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/38633.ts
-MSNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30001.ts
-Newsmax,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90392.ts
-Newsmax 2,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90393.ts
-NewsNation,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/99458.ts
-RTE NEWS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98809.ts
-SKY NEWS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/120391.ts
-The Weather Channel,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1454.ts
-FANDUEL RACING,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/97589.ts
-FANDUEL TV,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/35449.ts
-TYT Network,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/117499.ts
-Weather Nation,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90389.ts
-Yahoo Finance,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118679.ts
+fit NEWS,#genre#
+KABC,http://flordecota.fit:80/042539835803296/NjznEfPN17/213872
+KCAL,http://flordecota.fit:80/042539835803296/NjznEfPN17/213994
+CBSN LAX,http://flordecota.fit:80/042539835803296/NjznEfPN17/1032473
+KCBS,http://flordecota.fit:80/042539835803296/NjznEfPN17/213933
+KTLA,http://flordecota.fit:80/042539835803296/NjznEfPN17/30435
+KTLA,http://flordecota.fit:80/042539835803296/NjznEfPN17/1321712
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1063022
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1063014
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/214133
+KTTV,http://flordecota.fit:80/042539835803296/NjznEfPN17/214418
+SPECTRUM NEWS 1 LOS ANGELES,http://flordecota.fit:80/042539835803296/NjznEfPN17/1284290
+ABC NEWS LIVE,http://flordecota.fit:80/042539835803296/NjznEfPN17/248840
+ACCU WEATHER,http://flordecota.fit:80/042539835803296/NjznEfPN17/71503
+ALJAZEERA,http://flordecota.fit:80/042539835803296/NjznEfPN17/243953
+ALJAZEERA,http://flordecota.fit:80/042539835803296/NjznEfPN17/55783
+BBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/21334
+BBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/1382478
+Bloomberg TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/17698
+Bloomberg TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/108866
+CBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/42967
+CBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/30521
+CBS NEWS 24/7,http://kytv.xyz:80/live/brendan1/brendan1/517979.ts
+CGTN,http://flordecota.fit/042539835803296/NjznEfPN17/1027974
+CGTN,http://flordecota.fit/042539835803296/NjznEfPN17/1027922
+CGTN DOCUMENTARY,http://flordecota.fit/042539835803296/NjznEfPN17/110189
+CNN,http://flordecota.fit:80/042539835803296/NjznEfPN17/76564
+CNN,http://flordecota.fit:80/042539835803296/NjznEfPN17/71493
+CNN INTL,http://flordecota.fit:80/042539835803296/NjznEfPN17/108844
+CNN INTL,http://flordecota.fit:80/042539835803296/NjznEfPN17/110192
+CNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/71485
+CNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/30506
+CP24,http://flordecota.fit:80/042539835803296/NjznEfPN17/30497
+CP24,http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+FOX BUSINESS,http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+FOX BUSINESS,http://flordecota.fit:80/042539835803296/NjznEfPN17/110223
+FOX NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/71487
+FOX NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/1084575
+FOX NEWS LIVE NOW,http://flordecota.fit:80/042539835803296/NjznEfPN17/957038
+FOX WEATHER,http://flordecota.fit:80/042539835803296/NjznEfPN17/521134
+MSNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1383250
+MSNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/71491
+NEWSNATION,http://flordecota.fit/042539835803296/NjznEfPN17/332166
+NEWSMAX,http://flordecota.fit/042539835803296/NjznEfPN17/169717
+RT NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/773812
+RTE NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/17392
+SKY NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/980439
+SKY NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/41680
+TRT WORLD,http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+TRT WORLD,http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+THE WEATHER CHANNEL,http://flordecota.fit/042539835803296/NjznEfPN17/71504
+TVG,http://flordecota.fit/042539835803296/NjznEfPN17/71978
 
 primex LOS ANGELES,#genre#
 KABC,https://primexclusive.day:443/1444576/5450985/24250
@@ -2865,30 +3001,34 @@ Stingray Easy Listening,https://lotus.stingray.com/manifest/ose-137ads-montreal/
 TRACE Urban,https://amg01131-amg01131c1-mytvsuper-apac-7990.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-m
 
 1tv41 LOS ANGELES,#genre#
-KABC,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324431
-KCAL,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/120654
-KCBS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324432
-KNBC,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324434
-KTLA,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/120889
-KTTV,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324433
+KABC,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/324431
+KCAL,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/120654
+KCBS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/324432
+KNBC,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/324434
+KTLA,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/120889
+KTTV,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/324433
 
 1tv41 NEWS,#genre#
-BBC WORLD NEWS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/305067
-BLOOMBERG,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/272900
-CBS NEWS 24/7,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/21259
-CNN,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1817
-CNN INTL,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/57398
-CNBC,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/9815
-CP24,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/57401
-DW NEWS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/266586
-FOX BUSINESS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/17639
-FOX NEWS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1818
-FRANCE 24,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/266584
-MSNBC,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/21376
-RTE NEWS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/79108
-SKY NEWS,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/53757
-FANDUEL TV RACING,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/10259
-THE WEATHER CHANNEL,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/18926
+ALJAZEERA,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/160711
+BBC WORLD NEWS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/305067
+BLOOMBERG,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/272900
+CBS NEWS 24/7,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/21259
+CGTN,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/288075
+CNN,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/1817
+CNN INTL,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/327723
+CNBC,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/9815
+CP24,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/57401
+DW NEWS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/266586
+FOX BUSINESS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/17639
+FOX NEWS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/1818
+FRANCE 24,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/266584
+MSNBC,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/21376
+NEWSNATION,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/161450
+NEWSMAX,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/18939
+RTE NEWS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/79108
+SKY NEWS,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/53757
+FANDUEL TV RACING,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/10259
+THE WEATHER CHANNEL,http://1tv41.icu:8080/conradhall1@yahoo.com/conradhall1@2023/18926
 
 🎸演唱会现场,#genre#
 2025大湾区电影音乐晚会,https://vip.dytt-kan.com/20251002/7177_2723ad49/index.m3u8
